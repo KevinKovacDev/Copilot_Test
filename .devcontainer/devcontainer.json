@@ -1,0 +1,26 @@
+{
+  "name": "agent-isolated",
+  "build": {
+    "dockerfile": "Dockerfile",
+    "context": ".."
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "GitHub.copilot",
+        "GitHub.copilot-chat"
+      ]
+    }
+  },
+  "shutdownAction": "none",
+
+  "postCreateCommand": "npm install",
+  "forwardPorts": [
+    3000
+  ],
+  "runArgs": [
+    "--add-host=host.docker.internal:host-gateway",
+    "--name=agent-docker"
+  ],
+  "remoteUser": "node"
+}

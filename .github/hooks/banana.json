@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "hooks": {
+    // "PreToolUse": [
+    //   {
+    //     "type": "command",
+    //     "powershell": "powershell -NoProfile -ExecutionPolicy Bypass -File .github/hooks/block_uv.ps1",
+    //     "timeout": 10
+    //   }
+    // ],
+    // "PostToolUse": [
+    //   {
+    //     "type": "command",
+    //     "powershell": "powershell -NoProfile -ExecutionPolicy Bypass -File .github/hooks/audit_log.ps1",
+    //     "timeout": 10
+    //   }
+    // ],
+    // "UserPromptSubmit": [
+    //   {
+    //     "type": "command",
+    //     "powershell": "powershell -NoProfile -ExecutionPolicy Bypass -File .github/hooks/filter_secrets.ps1",
+    //     "timeout": 10
+    //   }
+    // ]
+  }
+}
